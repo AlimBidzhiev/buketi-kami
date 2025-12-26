@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>BUKETI KAMI — искусственные букеты</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: #fffafc;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #f6c1d1, #e8f2f0);
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 16px;
+        }
+
+        section {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 26px;
+        }
+
+        .catalog {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            margin: 15px 0 10px;
+            font-size: 18px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 10px 16px;
+            border-radius: 6px;
+            text-decoration: none;
+            color: white;
+            font-size: 14px;
+            display: inline-block;
+            text-align: center;
+        }
+
+        .tg { background: #2aabee; }
+        .wa { background: #25d366; }
+        .call { background: #f29ab2; }
+
+        .about, .contacts {
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 25px;
+            line-height: 1.6;
+        }
+
+        footer {
+            background: #f6c1d1;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+
+        /* Улучшение для тач-устройств: увеличим область клика */
+        .btn, a[href^="tel"], a[href^="https://wa.me"], a[href^="https://t.me"] {
+            min-height: 44px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>BUKETI KAMI</h1>
+    <p>Искусственные букеты ручной работы — красиво и надолго</p>
+</header>
+
+<section>
+    <h2>Каталог</h2>
+    <div class="catalog">
+
+        <div class="card">
+            <img src="korona.jpeg" alt="Букет с короной">
+            <h3>Букет с короной</h3>
+            <div class="buttons">
+                <a class="btn tg" href="https://t.me/kkkrmaaaa" rel="noopener noreferrer">Написать в TG</a>
+                <a class="btn wa" href="https://wa.me/79283980371" rel="noopener noreferrer">WhatsApp</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="korzina.jpg" alt="Букеты-корзинки">
+            <h3>Букеты-корзинки</h3>
+            <div class="buttons">
+                <a class="btn tg" href="https://t.me/kkkrmaaaa" rel="noopener noreferrer">Написать в TG</a>
+                <a class="btn wa" href="https://wa.me/79283980371" rel="noopener noreferrer">WhatsApp</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="roza.jpg" alt="Букет красных роз">
+            <h3>Букет красных роз</h3>
+            <div class="buttons">
+                <a class="btn tg" href="https://t.me/kkkrmaaaa" rel="noopener noreferrer">Написать в TG</a>
+                <a class="btn wa" href="https://wa.me/79283980371" rel="noopener noreferrer">WhatsApp</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>О магазине</h2>
+    <div class="about">
+        <p>
+            BUKETI KAMI — это искусственные букеты для подарков, интерьера и особых случаев.
+            Они не вянут, не требуют ухода и сохраняют аккуратный вид долгое время.
+        </p>
+        <p>
+            Работаем в городе <strong>Черкесск (КЧР), по адресу улица Магазинная 13A</strong>.  
+            <strong>Доставка имеется.</strong>
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>Контакты</h2>
+    <div class="contacts">
+        <p>📍 Черкесск, КЧР</p>
+        <p>📞 <a href="tel:+79283980371">+7 928 398-03-71</a></p>
+        <p>💬 Telegram: <a href="https://t.me/kkkrmaaaa" rel="noopener noreferrer">@kkkrmaaaa</a></p>
+        <p>💬 WhatsApp: <a href="https://wa.me/79283980371" rel="noopener noreferrer">написать</a></p>
+    </div>
+</section>
+
+<footer>
+    © BUKETI KAMI
+</footer>
+
+</body>
+</html>
